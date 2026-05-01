@@ -1,0 +1,9 @@
+=== FFT 浮力 · 蜂群架构 · 全局状态 ===
+项目分支: feat/fft-swarm-architecture
+状态文件: .agents/swarm-state.txt
+
+--- Agent 进度 ---
+[assistant] ad1a2c3c-16ab-4ec0-b0f1-eb20b11b84d1
+  任务: 创建蜂群架构 - 主控，负责分支创建、目录结构、主文档、委派子任务
+  进展: 分支已创建，目录结构已建，正在创建主文档和委派Agent prompt文件
+  更新: 2026-05-01
